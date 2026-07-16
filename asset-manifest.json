@@ -1,15 +1,13 @@
 {
   "files": {
-    "main.css": "/react-cra-app/static/css/main.d07e3a8f.css",
-    "main.js": "/react-cra-app/static/js/main.24296e76.js",
-    "static/js/453.0b6ca191.chunk.js": "/react-cra-app/static/js/453.0b6ca191.chunk.js",
+    "main.css": "/react-cra-app/static/css/main.8e68c519.css",
+    "main.js": "/react-cra-app/static/js/main.97953a88.js",
     "index.html": "/react-cra-app/index.html",
-    "main.d07e3a8f.css.map": "/react-cra-app/static/css/main.d07e3a8f.css.map",
-    "main.24296e76.js.map": "/react-cra-app/static/js/main.24296e76.js.map",
-    "453.0b6ca191.chunk.js.map": "/react-cra-app/static/js/453.0b6ca191.chunk.js.map"
+    "main.8e68c519.css.map": "/react-cra-app/static/css/main.8e68c519.css.map",
+    "main.97953a88.js.map": "/react-cra-app/static/js/main.97953a88.js.map"
   },
   "entrypoints": [
-    "static/css/main.d07e3a8f.css",
-    "static/js/main.24296e76.js"
+    "static/css/main.8e68c519.css",
+    "static/js/main.97953a88.js"
   ]
 }
